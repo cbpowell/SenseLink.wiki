@@ -30,7 +30,7 @@ To define a virtual plug that reports power based on some other (non-power) attr
 - `entity_id` [Required]: This tells SenseLink what HASS entity to observe for data.
 - `attribute` [Required]: This tells SenseLink what attribute of the specified entity to observe to calculate power usage. For example, `brightness` for a dimmer switch. Attributes can be found in HASS, on the configuration pane for an entity.
 - `attribute_max` [Required]: The maximum value of the attribute, corresponding the _highest_ power consumption of the entity.
-- `max_watts` [Required*]: The wattage to report to Sense when the specified attribute is at the maximum value, as defined by `attribute_max` (While noted as required, if not provided it will actually to `0.0`, which is probably useless!)
+- `max_watts` [Required*]: The wattage to report to Sense when the specified attribute is at the maximum value, as defined by `attribute_max` (While noted as required, if not provided it will default to `0.0`, which is probably useless!)
 - `attribute_min`: The minimum value of the attribute, corresponding to the _lowest_ power consumption of the entity (Defaults to `0.0`)
 - `min_watts`: The wattage to report to Sense when the specified attribute is at the minimum value, as defined by `attribute_min`
 - `off_usage`: The wattage to supply when the entity is described as "off" by HASS. This allows you to potentially specify the difference between an idle power and and off power, such as if the device has a vampire load (Defaults to value supplied for `min_watts`, or `0.0` if none)
