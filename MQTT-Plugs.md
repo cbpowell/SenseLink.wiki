@@ -1,1 +1,1 @@
-[In work!]
+In work! - see the [`config_example.yml`](../../blob/master/config_example.yml) file for now
