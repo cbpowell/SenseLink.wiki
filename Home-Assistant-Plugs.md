@@ -10,7 +10,8 @@ For a HASS source, you need to provide the `url` for your HASS server [Websocket
 ````yaml
 sources:
   - hass:
-      url: "ws://your.HASS.API.URL.here"
+      # Assumes your HASS API port is the default 8123
+      url: "ws://{Your HASS API URL or IP here}:8123/api/websocket"
       auth_token: "your_token_here"
       plugs:
       - FirstPlugHere: ...
