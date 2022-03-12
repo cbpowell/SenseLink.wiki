@@ -4,3 +4,5 @@ See the [README](https://github.com/cbpowell/SenseLink) for Usage instructions a
 
 1. [[Static Plugs]]
 2. [[Home Assistant Plugs]]
+3. [[MQTT Plugs]]
+4. [[Mutable Plugs]]
